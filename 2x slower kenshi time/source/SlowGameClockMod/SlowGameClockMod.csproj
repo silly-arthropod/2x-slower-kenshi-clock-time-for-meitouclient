@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <AssemblyName>SlowGameClock</AssemblyName>
+    <RootNamespace>SlowGameClock</RootNamespace>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <!--
+    Meitou.References is a compile-time-only reference pack published for each
+    full Meitou release. It supplies the Meitou API and Harmony references to
+    the compiler; these files are not copied into this mod's output or installed
+    with the mod. At runtime Meitou supplies its own assemblies.
+  -->
+  <ItemGroup>
+    <PackageReference Include="Meitou.References" Version="0.54.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="meitou.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="SlowGameClock.mod" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

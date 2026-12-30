@@ -1,0 +1,15 @@
+/home/mika/Área de trabalho/kenshitest/testmod2/SlowGameClockMod/bin/Release/net11.0/meitou.json
+/home/mika/Área de trabalho/kenshitest/testmod2/SlowGameClockMod/bin/Release/net11.0/SlowGameClock.mod
+/home/mika/Área de trabalho/kenshitest/testmod2/SlowGameClockMod/bin/Release/net11.0/SlowGameClock.deps.json
+/home/mika/Área de trabalho/kenshitest/testmod2/SlowGameClockMod/bin/Release/net11.0/SlowGameClock.dll
+/home/mika/Área de trabalho/kenshitest/testmod2/SlowGameClockMod/bin/Release/net11.0/SlowGameClock.pdb
+/home/mika/Área de trabalho/kenshitest/testmod2/SlowGameClockMod/obj/Release/net11.0/SlowGameClockMod.csproj.AssemblyReference.cache
+/home/mika/Área de trabalho/kenshitest/testmod2/SlowGameClockMod/obj/Release/net11.0/SlowGameClockMod.GeneratedMSBuildEditorConfig.editorconfig
+/home/mika/Área de trabalho/kenshitest/testmod2/SlowGameClockMod/obj/Release/net11.0/SlowGameClockMod.AssemblyInfoInputs.cache
+/home/mika/Área de trabalho/kenshitest/testmod2/SlowGameClockMod/obj/Release/net11.0/SlowGameClockMod.AssemblyInfo.cs
+/home/mika/Área de trabalho/kenshitest/testmod2/SlowGameClockMod/obj/Release/net11.0/SlowGameClockMod.csproj.CoreCompileInputs.cache
+/home/mika/Área de trabalho/kenshitest/testmod2/SlowGameClockMod/obj/Release/net11.0/SlowGameClock.dll
+/home/mika/Área de trabalho/kenshitest/testmod2/SlowGameClockMod/obj/Release/net11.0/refint/SlowGameClock.dll
+/home/mika/Área de trabalho/kenshitest/testmod2/SlowGameClockMod/obj/Release/net11.0/SlowGameClock.pdb
+/home/mika/Área de trabalho/kenshitest/testmod2/SlowGameClockMod/obj/Release/net11.0/ref/SlowGameClock.dll
+/home/mika/Área de trabalho/kenshitest/testmod2/SlowGameClockMod/obj/Release/net11.0/SlowGame.2139C526.Up2Date

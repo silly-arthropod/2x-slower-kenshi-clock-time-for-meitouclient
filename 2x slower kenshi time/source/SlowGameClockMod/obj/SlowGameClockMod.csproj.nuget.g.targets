@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<Project ToolsVersion="14.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ImportGroup Condition=" '$(ExcludeRestorePackageImports)' != 'true' ">
+    <Import Project="$(NuGetPackageRoot)meitou.references/0.54.0/build/Meitou.References.targets" Condition="Exists('$(NuGetPackageRoot)meitou.references/0.54.0/build/Meitou.References.targets')" />
+  </ImportGroup>
+</Project>
